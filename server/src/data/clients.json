@@ -1,0 +1,252 @@
+[
+  {
+    "firstName": "Amelia",
+    "surname": "Thompson",
+    "telephone": "07700 900123",
+    "email": "amelia.thompson@example.com",
+    "dob": "1992-04-15",
+    "gender": "female",
+    "clientNote": "Regular every 6 weeks",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Raj",
+    "surname": "Patel",
+    "telephone": "07123 456789",
+    "email": "raj.patel@example.com",
+    "dob": "1985-09-22",
+    "gender": "male",
+    "clientNote": "Prefers evening appointments",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Marta",
+    "surname": "Kowalska",
+    "telephone": "07345 112233",
+    "email": "marta.kowalska@example.com",
+    "dob": "1978-02-03",
+    "gender": "female",
+    "clientNote": "Sensitive scalp, avoid harsh products",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "James",
+    "surname": "Wilson",
+    "telephone": "07555 678901",
+    "email": "james.wilson@example.com",
+    "dob": "1966-11-19",
+    "gender": "male",
+    "clientNote": "",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Aisha",
+    "surname": "Khan",
+    "telephone": "07901 234567",
+    "email": "aisha.khan@example.com",
+    "dob": "1998-07-28",
+    "gender": "female",
+    "clientNote": "Likes balayage refreshes",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Oliver",
+    "surname": "Davies",
+    "telephone": "07444 332211",
+    "email": "oliver.davies@example.com",
+    "dob": "2001-01-12",
+    "gender": "male",
+    "clientNote": "",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Priya",
+    "surname": "Shah",
+    "telephone": "07666 445566",
+    "email": "priya.shah@example.com",
+    "dob": "1989-05-08",
+    "gender": "female",
+    "clientNote": "Prefers morning appointments",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Elena",
+    "surname": "Popescu",
+    "telephone": "07888 101112",
+    "email": "elena.popescu@example.com",
+    "dob": "1971-12-30",
+    "gender": "female",
+    "clientNote": "",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "George",
+    "surname": "Miller",
+    "telephone": "07777 998877",
+    "email": "george.miller@example.com",
+    "dob": "1959-03-24",
+    "gender": "male",
+    "clientNote": "Usually books with Sam",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Sofia",
+    "surname": "Ahmed",
+    "telephone": "07222 334455",
+    "email": "sofia.ahmed@example.com",
+    "dob": "1995-10-05",
+    "gender": "female",
+    "clientNote": "",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Niamh",
+    "surname": "O'Connor",
+    "telephone": "07333 221100",
+    "email": "niamh.oconnor@example.com",
+    "dob": "1982-06-17",
+    "gender": "female",
+    "clientNote": "Allergic to lavender products",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Mohammed",
+    "surname": "Hussain",
+    "telephone": "07511 223344",
+    "email": "mohammed.hussain@example.com",
+    "dob": "1975-08-09",
+    "gender": "male",
+    "clientNote": "",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Charlotte",
+    "surname": "Evans",
+    "telephone": "07999 887766",
+    "email": "charlotte.evans@example.com",
+    "dob": "2003-02-26",
+    "gender": "female",
+    "clientNote": "Interested in student offers",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Tomasz",
+    "surname": "Nowak",
+    "telephone": "07111 667788",
+    "email": "tomasz.nowak@example.com",
+    "dob": "1987-01-31",
+    "gender": "male",
+    "clientNote": "",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Grace",
+    "surname": "Campbell",
+    "telephone": "07456 789012",
+    "email": "grace.campbell@example.com",
+    "dob": "1962-09-14",
+    "gender": "female",
+    "clientNote": "Needs extra time for mobility",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Leah",
+    "surname": "Brown",
+    "telephone": "07654 321098",
+    "email": "leah.brown@example.com",
+    "dob": "1999-12-01",
+    "gender": "non-binary",
+    "clientNote": "",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Kiran",
+    "surname": "Singh",
+    "telephone": "07812 345678",
+    "email": "kiran.singh@example.com",
+    "dob": "1990-04-03",
+    "gender": "prefer-not-to-say",
+    "clientNote": "Prefers quiet appointments",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Hannah",
+    "surname": "Taylor",
+    "telephone": "07712 121212",
+    "email": "hannah.taylor@example.com",
+    "dob": "1984-07-19",
+    "gender": "female",
+    "clientNote": "",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Daniel",
+    "surname": "Green",
+    "telephone": "07321 654987",
+    "email": "daniel.green@example.com",
+    "dob": "1970-05-27",
+    "gender": "male",
+    "clientNote": "Skin fade every 3 weeks",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Fatima",
+    "surname": "Begum",
+    "telephone": "07567 890123",
+    "email": "fatima.begum@example.com",
+    "dob": "1996-11-11",
+    "gender": "female",
+    "clientNote": "Avoid ammonia-based colour",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Ewa",
+    "surname": "Zielinska",
+    "telephone": "07987 654321",
+    "email": "ewa.zielinska@example.com",
+    "dob": "1968-03-07",
+    "gender": "female",
+    "clientNote": "",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Thomas",
+    "surname": "Roberts",
+    "telephone": "07234 567890",
+    "email": "thomas.roberts@example.com",
+    "dob": "1958-10-21",
+    "gender": "male",
+    "clientNote": "Prefers no product after cut",
+    "marketingConsent": false
+  },
+  {
+    "firstName": "Mei",
+    "surname": "Chen",
+    "telephone": "07401 908070",
+    "email": "mei.chen@example.com",
+    "dob": "1993-06-06",
+    "gender": "female",
+    "clientNote": "",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Imogen",
+    "surname": "Clarke",
+    "telephone": "07601 234987",
+    "email": "imogen.clarke@example.com",
+    "dob": "1980-08-16",
+    "gender": "female",
+    "clientNote": "Usually books colour and blow dry together",
+    "marketingConsent": true
+  },
+  {
+    "firstName": "Zara",
+    "surname": "Ali",
+    "telephone": "07890 123456",
+    "email": "zara.ali@example.com",
+    "dob": "2000-05-23",
+    "gender": "female",
+    "clientNote": "",
+    "marketingConsent": false
+  }
+]
