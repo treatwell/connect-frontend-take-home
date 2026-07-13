@@ -52,7 +52,7 @@ run, and review.
 
 ## AI Usage
 
-Usage of AI tools is fine. If you use AI, we are interested in how you collaborated with it:
+Usage of AI agents is encouraged. If you use AI, we are interested in how you collaborated with it:
 the prompts or chat history, where it influenced your design, implementation, or debugging
 decisions, and where you chose to accept, reject, or adapt its suggestions.
 
@@ -119,4 +119,4 @@ Please submit your solution with:
 - A short note describing what you built and why.
 - Any assumptions you made about the API, user workflow, or product scope.
 - Anything you would improve or complete with more time.
-- AI prompt or chat history, if you used AI and are comfortable sharing it.
+- AI instructions, prompt, skills or chat history, if you used AI and are comfortable sharing it.
