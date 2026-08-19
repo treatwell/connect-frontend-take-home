@@ -3,9 +3,10 @@
 Thanks for taking the time to complete this exercise. We use it to understand how you
 approach product decisions, frontend architecture, tradeoffs, and communication.
 
-Please do not spend more than about **5 hours** on this. Submit whatever you have at that
-point, even if there are rough edges or unfinished ideas. We are more interested in how you
-think and what you choose to prioritise than in a perfectly polished app.
+The challenge is fairly easy, nothing you haven't done before, and the focus is in understanding
+how you think, what is your approach, what do you consider a priority, 
+and the way you take technical decisions with the product and users in mind and
+how you communicate these to stakeholders.
 
 ## The Brief
 
@@ -26,6 +27,7 @@ Use the provided API to create a frontend experience for salon staff. The requir
 - Show the existing list of clients.
 - Allow the user to add a new client.
 - Handle loading, error, and validation states thoughtfully.
+- Any other features you can think of?
 
 You can decide how much context to show in the list, how the creation flow should work, how
 to handle empty states, and what polish matters most for a real salon workflow. A focused,
@@ -45,10 +47,11 @@ run, and review.
 - **User Experience:** A clean, intuitive interface that fits the day-to-day salon workflow.
 - **Product Judgment:** Thoughtful decisions about what to prioritise and what to leave out.
 - **Component Composition:** Modular, reusable components with clear responsibilities.
-- **State Management & Caching:** Efficient and understandable handling of API data.
+- **State Management & Caching:** Efficient and understandable handling of API data and application state.
 - **Error & Loading States:** Graceful handling of slow requests, empty states, and failures.
 - **Code Quality:** Clean, tested, well-structured, maintainable TypeScript and React code.
 - **Communication:** Clear explanation of your reasoning, tradeoffs, and next steps.
+- **AI Usage:** Prompt, context, setup, agents/skills, methodology, human judgement.
 
 ## AI Usage
 
@@ -57,14 +60,15 @@ the prompts or chat history, where it influenced your design, implementation, or
 decisions, and where you chose to accept, reject, or adapt its suggestions.
 
 We will challenge you on the decisions you made during the follow-up conversation. If you
-offload the entire exercise to AI and do not understand the approaches taken, you may struggle to answer our questions.
+offload the entire exercise to AI and do not understand the approaches taken, 
+you may struggle to answer our questions.
 
 ## Follow-Up Call
 
-After submission, we will schedule a 1 hour call with two frontend or fullstack engineers.
+After submission, we will schedule a 90 minutes call with two frontend or fullstack engineers.
 You should be ready to:
 
-- Walk through the product experience you built.
+- Walk us through the product experience you built.
 - Explain your technical choices and tradeoffs.
 - Discuss how you handled API data, loading states, errors, and testing.
 - Talk through what you would do next with more time.
@@ -109,7 +113,7 @@ client data and exposes these JSON endpoints:
 - `POST /clients`
 
 `GET /clients` and `POST /clients` intentionally include random latency and occasional
-server errors so your frontend can demonstrate loading and error states.
+server errors so your frontend can demonstrate loading and error states. Check that this is working.
 
 ## Submission Guidance
 
